@@ -1,0 +1,15 @@
+# Build outputs
+build/
+out/
+_build/
+.vs/
+*.dll
+*.pdb
+*.lib
+*.exp
+*.obj
+*.ilk
+
+# Local backups
+*.r[0-9]*
+*.before_*
