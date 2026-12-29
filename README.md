@@ -1,7 +1,5 @@
 # NPC Logger (NpcTagger) for HITMAN 3
 
-**Private repository: share only with invited people, do not make public.**
-
 A ZHMModSDK plugin for HITMAN 3 (World of Assassination), single player / offline. The plugin and DLL are named
 **NpcTagger**. It tags NPCs in game, per level, keeps a saved list, and shows labels and boxes over tagged NPCs.
 
